@@ -46,6 +46,9 @@ Prepared a dedicated backup storage volume labelled `SERVER_BACKUP` and assigned
 
 Installed and configured the Windows Server Backup feature.
 
+[image](https://github.com/heis-cyb3rski/WINDOWS-SERVER-ADMINISTRATION/blob/01319647d56c27d5bef6c3a068fe81af9fdf128a/Enterprise-Windows-Server-Backup-DR-Monitoring/01-server-identity%2001.png)
+
+
 ### 2. Business Data Backup
 
 Created sample business data representing different organizational departments:
